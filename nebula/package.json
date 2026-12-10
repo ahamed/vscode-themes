@@ -1,14 +1,39 @@
 {
 	"name": "nebula",
-	"displayName": "Nebula",
+	"displayName": "Nebula Pillars",
 	"description": "Dark and light color themes drawn from the Eagle Nebula's Pillars of Creation, tuned for WCAG AA contrast.",
 	"version": "0.1.0",
-	"publisher": "local",
+	"publisher": "ahamed",
+	"license": "MIT",
+	"icon": "icon.png",
+	"galleryBanner": {
+		"color": "#16171f",
+		"theme": "dark"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/ahamed/vscode-themes.git",
+		"directory": "nebula"
+	},
+	"bugs": {
+		"url": "https://github.com/ahamed/vscode-themes/issues"
+	},
+	"homepage": "https://github.com/ahamed/vscode-themes/tree/main/nebula#readme",
 	"engines": {
 		"vscode": "^1.90.0"
 	},
 	"categories": [
 		"Themes"
+	],
+	"keywords": [
+		"theme",
+		"color theme",
+		"dark",
+		"light",
+		"accessible",
+		"wcag",
+		"nebula",
+		"space"
 	],
 	"scripts": {
 		"build": "node scripts/build.mjs"
@@ -16,12 +41,12 @@
 	"contributes": {
 		"themes": [
 			{
-				"label": "Nebula",
+				"label": "Nebula Pillars",
 				"uiTheme": "vs-dark",
 				"path": "./themes/nebula-color-theme.json"
 			},
 			{
-				"label": "Nebula Light",
+				"label": "Nebula Pillars Light",
 				"uiTheme": "vs",
 				"path": "./themes/nebula-light-color-theme.json"
 			}

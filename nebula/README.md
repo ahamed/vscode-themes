@@ -1,9 +1,9 @@
-# Nebula
+# Nebula Pillars
 
 Two VS Code color themes drawn from the Eagle Nebula's *Pillars of Creation*:
 
-- **Nebula**: dark, on the cool slate of the empty sky (`#16171f`).
-- **Nebula Light**: light, on a warm dust off-white (`#f6f2ef`).
+- **Nebula Pillars**: dark, on the cool slate of the empty sky (`#16171f`).
+- **Nebula Pillars Light**: light, on a warm dust off-white (`#f6f2ef`).
 
 | Role | Color source | Dark | Light |
 |------|--------------|------|-------|
@@ -32,7 +32,7 @@ The build refuses to write the themes if any pair drops below AA.
 
 ## Trying it
 
-Open this folder in VS Code and press F5. In the window that opens, run **Preferences: Color Theme** and pick Nebula or Nebula Light.
+Open this folder in VS Code and press F5. In the window that opens, run **Preferences: Color Theme** and pick Nebula Pillars or Nebula Pillars Light.
 
 To install it permanently:
 

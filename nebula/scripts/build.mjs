@@ -5,7 +5,7 @@ import { writeFileSync } from 'node:fs';
 // Colors picked from the Eagle Nebula "Pillars of Creation" photo:
 // sky slate, nebula rose, pillar-tip peach, star-core cream, star cyan, haze lavender.
 const dark = {
-	name: 'Nebula', type: 'dark', uiTheme: 'vs-dark',
+	name: 'Nebula Pillars', type: 'dark', uiTheme: 'vs-dark',
 	bg: '#16171f', bgSide: '#13141a', bgDeep: '#101117', bgWidget: '#1d1e28', bgInput: '#1d1e28',
 	lineHi: '#1d1e28', border: '#2a2b38', borderStrong: '#6d6980',
 	fg: '#d9d5de', fgMuted: '#a39eae', fgDim: '#8e899c',
@@ -24,7 +24,7 @@ const dark = {
 };
 
 const light = {
-	name: 'Nebula Light', type: 'light', uiTheme: 'vs',
+	name: 'Nebula Pillars Light', type: 'light', uiTheme: 'vs',
 	bg: '#f6f2ef', bgSide: '#efe9e5', bgDeep: '#e9e2dd', bgWidget: '#fbf9f7', bgInput: '#fbf9f7',
 	lineHi: '#efe7e3', border: '#ddd3cd', borderStrong: '#857b86',
 	fg: '#3a3340', fgMuted: '#5f5765', fgDim: '#665e6b',

@@ -3,12 +3,36 @@
 	"displayName": "Fulera",
 	"description": "Dark and light color themes drawn from a sunlit field of zinnias, marigolds and petunias, tuned for WCAG AAA contrast.",
 	"version": "1.0.0",
-	"publisher": "local",
+	"publisher": "ahamed",
+	"license": "MIT",
+	"icon": "icon.png",
+	"galleryBanner": {
+		"color": "#151a17",
+		"theme": "dark"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/ahamed/vscode-themes.git",
+		"directory": "fulera"
+	},
+	"bugs": {
+		"url": "https://github.com/ahamed/vscode-themes/issues"
+	},
+	"homepage": "https://github.com/ahamed/vscode-themes/tree/main/fulera#readme",
 	"engines": {
 		"vscode": "^1.90.0"
 	},
 	"categories": [
 		"Themes"
+	],
+	"keywords": [
+		"theme",
+		"color theme",
+		"dark",
+		"light",
+		"accessible",
+		"wcag",
+		"flowers"
 	],
 	"scripts": {
 		"build": "node scripts/build.mjs"
