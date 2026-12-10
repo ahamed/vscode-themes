@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Layout
 
-This folder holds three separate VS Code color-theme extensions: `nebula/` (dark + light, WCAG AA), `fulera/` (dark + light, WCAG AAA) and `filament/` (dark only, WCAG AAA with documented exceptions). Each is its own package with no dependencies and no shared code; run commands from inside the theme's folder. It is not a git repo.
+This folder holds three separate VS Code color-theme extensions: `nebula-pillars/` (dark + light, WCAG AA), `fulera/` (dark + light, WCAG AAA) and `filament/` (dark only, WCAG AAA with documented exceptions). Each is its own package with no dependencies and no shared code; run commands from inside the theme's folder. The repo is github.com/ahamed/vscode-themes.
 
 ## Commands (per theme folder)
 

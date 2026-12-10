@@ -13,12 +13,12 @@
 	"repository": {
 		"type": "git",
 		"url": "https://github.com/ahamed/vscode-themes.git",
-		"directory": "nebula"
+		"directory": "nebula-pillars"
 	},
 	"bugs": {
 		"url": "https://github.com/ahamed/vscode-themes/issues"
 	},
-	"homepage": "https://github.com/ahamed/vscode-themes/tree/main/nebula#readme",
+	"homepage": "https://github.com/ahamed/vscode-themes/tree/main/nebula-pillars#readme",
 	"engines": {
 		"vscode": "^1.90.0"
 	},

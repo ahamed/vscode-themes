@@ -9,7 +9,7 @@ on:
       theme:
         description: Theme to publish
         type: choice
-        options: [all, nebula, fulera, filament]
+        options: [all, nebula-pillars, fulera, filament]
         default: all
 
 permissions:
@@ -21,7 +21,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        theme: ${{ inputs.theme == 'all' && fromJSON('["nebula", "fulera", "filament"]') || fromJSON(format('["{0}"]', inputs.theme)) }}
+        theme: ${{ inputs.theme == 'all' && fromJSON('["nebula-pillars", "fulera", "filament"]') || fromJSON(format('["{0}"]', inputs.theme)) }}
     runs-on: ubuntu-latest
     defaults:
       run:
