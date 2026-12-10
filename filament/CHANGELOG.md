@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 - 2026-12-10
+
+- New icon: a tungsten Edison bulb with a glowing filament.
+
 ## 1.0.0 - 2026-12-10
 
 First release.

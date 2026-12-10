@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<defs><clipPath id="card"><rect width="128" height="128" rx="26"/></clipPath><radialGradient id="halo" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#ffbe5c" stop-opacity=".55"/><stop offset=".45" stop-color="#ff804d" stop-opacity=".18"/><stop offset="1" stop-color="#ff804d" stop-opacity="0"/></radialGradient>
+<radialGradient id="glass" cx="50%" cy="55%" r="60%"><stop offset="0" stop-color="#ffbe5c" stop-opacity=".35"/><stop offset="1" stop-color="#ffd9a6" stop-opacity=".06"/></radialGradient>
+<linearGradient id="brass" x1="0" x2="1"><stop offset="0" stop-color="#7a5a26"/><stop offset=".45" stop-color="#e0b25c"/><stop offset="1" stop-color="#6a4c1e"/></linearGradient>
+<filter id="glowf" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter></defs>
+<g clip-path="url(#card)"><rect width="128" height="128" fill="#0e120f"/>
+<rect width="128" height="128" fill="url(#halo)"/>
+<path d="M46 92 C46 82 30 72 30 52 C30 32 46 18 64 18 C82 18 98 32 98 52 C98 72 82 82 82 92 Z" fill="url(#glass)" stroke="#ffd9a6" stroke-opacity=".55" stroke-width="1.6"/>
+<path d="M40 40 C42 30 50 24 58 22" stroke="#fff" stroke-opacity=".35" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M56 92 L52 74 M72 92 L76 74 M64 92 L64 40" stroke="#8a7a66" stroke-width="1.2" fill="none"/>
+<g filter="url(#glowf)" opacity=".9"><path d="M44 74 Q48 86 52 74 Q56 86 60 74 Q64 86 68 74 Q72 86 76 74 Q80 86 84 74" stroke="#ff804d" stroke-width="5" fill="none"/><path d="M44 74 C41 60 47 50 44 40 M52 74 C49 60 55 50 52 40 M60 74 C57 60 63 50 60 40 M68 74 C65 60 71 50 68 40 M76 74 C73 60 79 50 76 40 M84 74 C81 60 87 50 84 40" stroke="#ffa938" stroke-width="4" fill="none"/></g>
+<path d="M44 74 Q48 86 52 74 Q56 86 60 74 Q64 86 68 74 Q72 86 76 74 Q80 86 84 74" stroke="#ffe3b0" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<path d="M44 74 C41 60 47 50 44 40 M52 74 C49 60 55 50 52 40 M60 74 C57 60 63 50 60 40 M68 74 C65 60 71 50 68 40 M76 74 C73 60 79 50 76 40 M84 74 C81 60 87 50 84 40" stroke="#ffd27a" stroke-width="1.3" fill="none"/>
+<rect x="46" y="92" width="36" height="20" rx="3" fill="url(#brass)"/>
+<path d="M46 97 H82 M46 102 H82 M46 107 H82" stroke="#5a4320" stroke-width="1.4"/>
+<path d="M54 112 H74 L70 119 H58 Z" fill="#3a2e1c"/></g>
+</svg>
