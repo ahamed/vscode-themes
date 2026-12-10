@@ -15,7 +15,7 @@ npx @vscode/vsce package      # produce the .vsix
 
 F5 in VS Code (`.vscode/launch.json`) opens an Extension Development Host to try the theme. There are no tests: the contrast checks in the build are the test.
 
-Publishing to the Marketplace (publisher `ahamed`) runs from GitHub Actions via `.github/workflows/publish.yml` (manual trigger, Trusted Publishing/OIDC, no PAT). The same job then publishes to Open VSX (namespace `ahamed`, used by Cursor and VSCodium) with the `OVSX_PAT` repo secret. Extension `name`s must be unique across each whole marketplace, not just per publisher (`nebula` was taken). It rebuilds and fails if the committed `themes/*.json` differs from the build output, and skips versions already published, so bump `version` in `package.json` to release.
+Publishing to the Marketplace (publisher `ahamed`) runs from GitHub Actions via `.github/workflows/publish.yml` (manual trigger, Trusted Publishing/OIDC, no PAT). It rebuilds and fails if the committed `themes/*.json` differs from the build output, and skips versions already published, so bump `version` in `package.json` to release. It does not publish to Open VSX, so Cursor and VSCodium can't find the themes in their extension search; install the `.vsix` there instead. Extension `name`s must be unique across each whole marketplace, not just per publisher (`nebula` was taken).
 
 ## How a theme is built
 
