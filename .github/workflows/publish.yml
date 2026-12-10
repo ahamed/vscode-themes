@@ -1,4 +1,4 @@
-# Publishes the themes to the VS Code Marketplace with Trusted Publishing (OIDC), so no PAT is stored.
+# Publishes the themes to the VS Code Marketplace with Trusted Publishing (OIDC), so no PAT is stored, and to Open VSX.
 # Needs a Trusted Publishing policy on the "ahamed" publisher for repo ahamed/vscode-themes, workflow publish.yml.
 # Run it from the Actions tab. A version already on the Marketplace is skipped, so bump "version" to release.
 name: Publish
@@ -34,3 +34,7 @@ jobs:
       # Fails the job if any contrast check fails, and makes sure the committed theme JSON is current.
       - run: npm run build && git diff --exit-code -- themes
       - run: npx -y @vscode/vsce publish --oidc --skip-duplicate
+      # Open VSX (Cursor, VSCodium). Uses the OVSX_PAT secret; with no secret, ovsx falls back to trusted publishing.
+      - run: npx -y ovsx publish --skip-duplicate
+        env:
+          OVSX_PAT: ${{ secrets.OVSX_PAT }}
