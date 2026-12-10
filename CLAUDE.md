@@ -15,6 +15,8 @@ npx @vscode/vsce package      # produce the .vsix
 
 F5 in VS Code (`.vscode/launch.json`) opens an Extension Development Host to try the theme. There are no tests: the contrast checks in the build are the test.
 
+Publishing to the Marketplace (publisher `ahamed`) runs from GitHub Actions via `.github/workflows/publish.yml` (manual trigger, Trusted Publishing/OIDC, no PAT). It rebuilds and fails if the committed `themes/*.json` differs from the build output, and skips versions already published, so bump `version` in `package.json` to release.
+
 ## How a theme is built
 
 `themes/*.json` is generated output. Never edit it by hand; edit `scripts/build.mjs` and rebuild. Each `build.mjs` is self-contained and has the same shape:
