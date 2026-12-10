@@ -1,0 +1,25 @@
+{
+	"name": "filament",
+	"displayName": "Filament",
+	"description": "A dark color theme of colored LED bulb filaments glowing against a deep green-black, tuned for WCAG AAA contrast.",
+	"version": "1.0.0",
+	"publisher": "local",
+	"engines": {
+		"vscode": "^1.90.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"scripts": {
+		"build": "node scripts/build.mjs"
+	},
+	"contributes": {
+		"themes": [
+			{
+				"label": "Filament",
+				"uiTheme": "vs-dark",
+				"path": "./themes/filament-color-theme.json"
+			}
+		]
+	}
+}

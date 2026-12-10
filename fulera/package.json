@@ -1,0 +1,30 @@
+{
+	"name": "fulera",
+	"displayName": "Fulera",
+	"description": "Dark and light color themes drawn from a sunlit field of zinnias, marigolds and petunias, tuned for WCAG AAA contrast.",
+	"version": "1.0.0",
+	"publisher": "local",
+	"engines": {
+		"vscode": "^1.90.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"scripts": {
+		"build": "node scripts/build.mjs"
+	},
+	"contributes": {
+		"themes": [
+			{
+				"label": "Fulera",
+				"uiTheme": "vs-dark",
+				"path": "./themes/fulera-color-theme.json"
+			},
+			{
+				"label": "Fulera Light",
+				"uiTheme": "vs",
+				"path": "./themes/fulera-light-color-theme.json"
+			}
+		]
+	}
+}

@@ -1,0 +1,30 @@
+{
+	"name": "nebula",
+	"displayName": "Nebula",
+	"description": "Dark and light color themes drawn from the Eagle Nebula's Pillars of Creation, tuned for WCAG AA contrast.",
+	"version": "0.1.0",
+	"publisher": "local",
+	"engines": {
+		"vscode": "^1.90.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"scripts": {
+		"build": "node scripts/build.mjs"
+	},
+	"contributes": {
+		"themes": [
+			{
+				"label": "Nebula",
+				"uiTheme": "vs-dark",
+				"path": "./themes/nebula-color-theme.json"
+			},
+			{
+				"label": "Nebula Light",
+				"uiTheme": "vs",
+				"path": "./themes/nebula-light-color-theme.json"
+			}
+		]
+	}
+}
