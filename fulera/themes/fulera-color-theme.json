@@ -21,7 +21,7 @@
 		"textCodeBlock.background": "#1b211d",
 		"textBlockQuote.background": "#121613",
 		"textBlockQuote.border": "#55b0ff",
-		"textPreformat.foreground": "#53c11c",
+		"textPreformat.foreground": "#9be87a",
 		"textPreformat.background": "#1b211d",
 		"textSeparator.foreground": "#27302a",
 		"toolbar.hoverBackground": "#1e2520",
@@ -235,7 +235,7 @@
 		"editor.foldBackground": "#55b0ff14",
 		"editorBracketMatch.background": "#7fc6ff26",
 		"editorBracketMatch.border": "#7fc6ff",
-		"editorBracketHighlight.foreground1": "#53c11c",
+		"editorBracketHighlight.foreground1": "#9be87a",
 		"editorBracketHighlight.foreground2": "#55b0ff",
 		"editorBracketHighlight.foreground3": "#7fc6ff",
 		"editorBracketHighlight.foreground4": "#ff8c28",
@@ -348,7 +348,7 @@
 		"gitDecoration.submoduleResourceForeground": "#ff8c28",
 		"scmGraph.foreground1": "#ff7ccf",
 		"scmGraph.foreground2": "#7fc6ff",
-		"scmGraph.foreground3": "#53c11c",
+		"scmGraph.foreground3": "#9be87a",
 		"scmGraph.foreground4": "#55b0ff",
 		"scmGraph.foreground5": "#ffe862",
 		"terminal.background": "#151a17",
@@ -399,7 +399,7 @@
 		"debugConsole.sourceForeground": "#bbc1ba",
 		"debugTokenExpression.name": "#55b0ff",
 		"debugTokenExpression.value": "#e2e4dc",
-		"debugTokenExpression.string": "#53c11c",
+		"debugTokenExpression.string": "#9be87a",
 		"debugTokenExpression.number": "#ff8c28",
 		"debugTokenExpression.boolean": "#ff8c28",
 		"debugTokenExpression.error": "#ffa8a4",
@@ -433,7 +433,7 @@
 		"symbolIcon.constantForeground": "#ff8c28",
 		"symbolIcon.numberForeground": "#ff8c28",
 		"symbolIcon.booleanForeground": "#ff8c28",
-		"symbolIcon.stringForeground": "#53c11c",
+		"symbolIcon.stringForeground": "#9be87a",
 		"symbolIcon.propertyForeground": "#ffe862",
 		"symbolIcon.fieldForeground": "#ffe862",
 		"symbolIcon.variableForeground": "#e2e4dc",
@@ -497,7 +497,7 @@
 				"punctuation.definition.string"
 			],
 			"settings": {
-				"foreground": "#53c11c"
+				"foreground": "#9be87a"
 			}
 		},
 		{
@@ -736,7 +736,7 @@
 			"foreground": "#7c8b80",
 			"italic": false
 		},
-		"string": "#53c11c",
+		"string": "#9be87a",
 		"number": "#ff8c28",
 		"regexp": "#ffe862",
 		"operator": "#bbc1b9",

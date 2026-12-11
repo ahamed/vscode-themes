@@ -12,7 +12,7 @@ const dark = {
 	lineHi: '#1b211d', border: '#27302a', borderStrong: '#66736a',
 	fg: '#e2e4dc', fgMuted: '#bbc1ba', fgDim: '#bac0ba',
 	comment: '#7c8b80', punct: '#bbc1b9', lineNo: '#bac0bb',
-	magenta: '#ff7ccf', accent: '#7fc6ff', func: '#b899ff', string: '#53c11c', number: '#ff8c28',
+	magenta: '#ff7ccf', accent: '#7fc6ff', func: '#b899ff', string: '#9be87a', number: '#ff8c28',
 	typeColor: '#55b0ff', property: '#ffe862', param: '#72e5d6', highlight: '#ff8c28',
 	error: '#ffa8a4', warning: '#ffb53e', info: '#7fc6ff', hint: '#b899ff', added: '#7fe476',
 	onAccent: '#0f1210', // text on sky/magenta filled controls
@@ -47,7 +47,7 @@ const light = {
 const TEXT_MIN = 7; // WCAG AAA for all text
 // By request, these roles are held to AA (4.5:1) only inside selections and find/word highlights,
 // which buys a deeper color; they stay AAA on the editor, current line and widgets.
-const AA_IN_HIGHLIGHTS = { dark: ['func', 'magenta', 'number', 'typeColor', 'string'], light: [] };
+const AA_IN_HIGHLIGHTS = { dark: ['func', 'magenta', 'number', 'typeColor'], light: [] };
 // By request, comments are muted: AA (4.5:1) on the editor, 3:1 inside selections and find highlights.
 const COMMENT_MIN = { plain: 4.5, highlights: 3 };
 

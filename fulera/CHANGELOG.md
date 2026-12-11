@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 - 2026-12-11
+
+- Strings in the dark theme are back to the lighter leaf green (`#9be87a`), which meets AAA (7:1) everywhere, selections included.
+
 ## 1.0.1 - 2026-12-10
 
 - New icon: a single pink dahlia.
