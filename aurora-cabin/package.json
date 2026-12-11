@@ -1,0 +1,54 @@
+{
+	"name": "aurora-cabin",
+	"displayName": "Aurora Cabin",
+	"description": "A vibrant dark color theme drawn from northern lights over a snowy cabin, with every text color at WCAG AAA (7:1) contrast.",
+	"version": "1.0.0",
+	"publisher": "ahamed",
+	"license": "MIT",
+	"icon": "icon.png",
+	"galleryBanner": {
+		"color": "#0b1228",
+		"theme": "dark"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/ahamed/vscode-themes.git",
+		"directory": "aurora-cabin"
+	},
+	"bugs": {
+		"url": "https://github.com/ahamed/vscode-themes/issues"
+	},
+	"homepage": "https://github.com/ahamed/vscode-themes/tree/main/aurora-cabin#readme",
+	"engines": {
+		"vscode": "^1.90.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"keywords": [
+		"theme",
+		"color theme",
+		"dark",
+		"accessible",
+		"wcag",
+		"aaa",
+		"vibrant",
+		"aurora",
+		"northern lights",
+		"night",
+		"snow",
+		"winter"
+	],
+	"scripts": {
+		"build": "node scripts/build.mjs"
+	},
+	"contributes": {
+		"themes": [
+			{
+				"label": "Aurora Cabin",
+				"uiTheme": "vs-dark",
+				"path": "./themes/aurora-cabin-color-theme.json"
+			}
+		]
+	}
+}

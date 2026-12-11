@@ -1,0 +1,54 @@
+{
+	"name": "reef-glass",
+	"displayName": "Reef Glass",
+	"description": "A vibrant dark color theme drawn from a coral reef under shallow water, with every text color at WCAG AAA (7:1) contrast.",
+	"version": "1.0.0",
+	"publisher": "ahamed",
+	"license": "MIT",
+	"icon": "icon.png",
+	"galleryBanner": {
+		"color": "#001923",
+		"theme": "dark"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/ahamed/vscode-themes.git",
+		"directory": "reef-glass"
+	},
+	"bugs": {
+		"url": "https://github.com/ahamed/vscode-themes/issues"
+	},
+	"homepage": "https://github.com/ahamed/vscode-themes/tree/main/reef-glass#readme",
+	"engines": {
+		"vscode": "^1.90.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"keywords": [
+		"theme",
+		"color theme",
+		"dark",
+		"accessible",
+		"wcag",
+		"aaa",
+		"vibrant",
+		"ocean",
+		"reef",
+		"coral",
+		"teal",
+		"underwater"
+	],
+	"scripts": {
+		"build": "node scripts/build.mjs"
+	},
+	"contributes": {
+		"themes": [
+			{
+				"label": "Reef Glass",
+				"uiTheme": "vs-dark",
+				"path": "./themes/reef-glass-color-theme.json"
+			}
+		]
+	}
+}

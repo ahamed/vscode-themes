@@ -1,0 +1,54 @@
+{
+	"name": "saffron-souk",
+	"displayName": "Saffron Souk",
+	"description": "A vibrant dark color theme drawn from a Moroccan spice market at dusk, with every text color at WCAG AAA (7:1) contrast.",
+	"version": "1.0.0",
+	"publisher": "ahamed",
+	"license": "MIT",
+	"icon": "icon.png",
+	"galleryBanner": {
+		"color": "#10142a",
+		"theme": "dark"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/ahamed/vscode-themes.git",
+		"directory": "saffron-souk"
+	},
+	"bugs": {
+		"url": "https://github.com/ahamed/vscode-themes/issues"
+	},
+	"homepage": "https://github.com/ahamed/vscode-themes/tree/main/saffron-souk#readme",
+	"engines": {
+		"vscode": "^1.90.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"keywords": [
+		"theme",
+		"color theme",
+		"dark",
+		"accessible",
+		"wcag",
+		"aaa",
+		"vibrant",
+		"moroccan",
+		"spice",
+		"saffron",
+		"dusk",
+		"warm"
+	],
+	"scripts": {
+		"build": "node scripts/build.mjs"
+	},
+	"contributes": {
+		"themes": [
+			{
+				"label": "Saffron Souk",
+				"uiTheme": "vs-dark",
+				"path": "./themes/saffron-souk-color-theme.json"
+			}
+		]
+	}
+}

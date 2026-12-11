@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Layout
 
-This folder holds three separate VS Code color-theme extensions: `nebula-pillars/` (dark + light, WCAG AA), `fulera/` (dark + light, WCAG AAA) and `filament/` (dark only, WCAG AAA with documented exceptions). Each is its own package with no dependencies and no shared code; run commands from inside the theme's folder. The repo is github.com/ahamed/vscode-themes.
+This folder holds nine separate VS Code color-theme extensions: `nebula-pillars/` (dark + light, WCAG AA), `fulera/` (dark + light, WCAG AAA), `filament/` (dark only, WCAG AAA with documented exceptions), and six dark scene themes held to strict WCAG AAA with no exceptions: `saffron-souk/`, `reef-glass/`, `koi-maple/`, `aurora-cabin/`, `jaipur-doors/` and `rickshaw/` (extension name `rickshaw-art`). Each is its own package with no dependencies and no shared code; run commands from inside the theme's folder. The repo is github.com/ahamed/vscode-themes.
 
 ## Commands (per theme folder)
 
@@ -28,7 +28,7 @@ Publishing to the Marketplace (publisher `ahamed`) runs from GitHub Actions via 
 5. **`build(p)`**: maps palette roles to `colors` (workbench), `tokenColors` (TextMate scopes) and `semanticTokenColors`.
 6. **Run**: if any check fails it prints each `FAIL` and exits 1 without writing anything; otherwise it writes the JSON files.
 
-The three scripts were copied from one another, so a structural fix (a new workbench key, a scope, a check) usually belongs in all three; apply it per file, since the role names differ.
+The scripts were copied from one another (the six scene themes from Filament's), so a structural fix (a new workbench key, a scope, a check) usually belongs in all three; apply it per file, since the role names differ.
 
 ## Design rules the READMEs commit to
 

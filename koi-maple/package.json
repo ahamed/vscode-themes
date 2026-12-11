@@ -1,0 +1,54 @@
+{
+	"name": "koi-maple",
+	"displayName": "Koi Maple",
+	"description": "A vibrant dark color theme drawn from a Japanese koi pond in autumn, with every text color at WCAG AAA (7:1) contrast.",
+	"version": "1.0.0",
+	"publisher": "ahamed",
+	"license": "MIT",
+	"icon": "icon.png",
+	"galleryBanner": {
+		"color": "#0c181b",
+		"theme": "dark"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/ahamed/vscode-themes.git",
+		"directory": "koi-maple"
+	},
+	"bugs": {
+		"url": "https://github.com/ahamed/vscode-themes/issues"
+	},
+	"homepage": "https://github.com/ahamed/vscode-themes/tree/main/koi-maple#readme",
+	"engines": {
+		"vscode": "^1.90.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"keywords": [
+		"theme",
+		"color theme",
+		"dark",
+		"accessible",
+		"wcag",
+		"aaa",
+		"vibrant",
+		"japanese",
+		"koi",
+		"autumn",
+		"maple",
+		"pond"
+	],
+	"scripts": {
+		"build": "node scripts/build.mjs"
+	},
+	"contributes": {
+		"themes": [
+			{
+				"label": "Koi Maple",
+				"uiTheme": "vs-dark",
+				"path": "./themes/koi-maple-color-theme.json"
+			}
+		]
+	}
+}

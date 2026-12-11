@@ -1,0 +1,54 @@
+{
+	"name": "jaipur-doors",
+	"displayName": "Jaipur Doors",
+	"description": "A vibrant dark color theme drawn from Rajasthani painted doors, with every text color at WCAG AAA (7:1) contrast.",
+	"version": "1.0.0",
+	"publisher": "ahamed",
+	"license": "MIT",
+	"icon": "icon.png",
+	"galleryBanner": {
+		"color": "#031a1a",
+		"theme": "dark"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/ahamed/vscode-themes.git",
+		"directory": "jaipur-doors"
+	},
+	"bugs": {
+		"url": "https://github.com/ahamed/vscode-themes/issues"
+	},
+	"homepage": "https://github.com/ahamed/vscode-themes/tree/main/jaipur-doors#readme",
+	"engines": {
+		"vscode": "^1.90.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"keywords": [
+		"theme",
+		"color theme",
+		"dark",
+		"accessible",
+		"wcag",
+		"aaa",
+		"vibrant",
+		"indian",
+		"jaipur",
+		"rajasthan",
+		"teal",
+		"painted"
+	],
+	"scripts": {
+		"build": "node scripts/build.mjs"
+	},
+	"contributes": {
+		"themes": [
+			{
+				"label": "Jaipur Doors",
+				"uiTheme": "vs-dark",
+				"path": "./themes/jaipur-doors-color-theme.json"
+			}
+		]
+	}
+}
