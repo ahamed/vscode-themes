@@ -1,0 +1,38 @@
+# Publishes the themes to Open VSX (the store Cursor and VSCodium search), namespace "ahamed".
+# Needs the OVSX_PAT repo secret: an Open VSX access token (open-vsx.org/user-settings/tokens).
+# Run it from the Actions tab. A version already on Open VSX is skipped, so bump "version" to release.
+# Keep the theme list in step with publish.yml.
+name: Publish to Open VSX
+
+on:
+  workflow_dispatch:
+    inputs:
+      theme:
+        description: Theme to publish
+        type: choice
+        options: [all, nebula-pillars, fulera, filament, saffron-souk, reef-glass, koi-maple, aurora-cabin, jaipur-doors, rickshaw]
+        default: all
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    strategy:
+      fail-fast: false
+      matrix:
+        theme: ${{ inputs.theme == 'all' && fromJSON('["nebula-pillars", "fulera", "filament", "saffron-souk", "reef-glass", "koi-maple", "aurora-cabin", "jaipur-doors", "rickshaw"]') || fromJSON(format('["{0}"]', inputs.theme)) }}
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ${{ matrix.theme }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # Fails the job if any contrast check fails, and makes sure the committed theme JSON is current.
+      - run: npm run build && git diff --exit-code -- themes
+      - run: npx -y ovsx publish --skip-duplicate
+        env:
+          OVSX_PAT: ${{ secrets.OVSX_PAT }}
