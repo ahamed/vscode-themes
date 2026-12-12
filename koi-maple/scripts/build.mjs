@@ -2,29 +2,31 @@
 // pair misses WCAG AAA (7:1 for all text, 3:1 for UI boundaries). Run: node scripts/build.mjs
 import { writeFileSync } from 'node:fs';
 
-// Koi Maple: a Japanese koi pond in autumn. Scene colors #2F3A3D, #E8853A, #F2EDE4, #B0392C, #6E7F45, each kept at its hue and pushed
-// (OKLCH lightness only, chroma kept as high as the gamut allows) until it reaches 7:1 on every surface.
-// keyword = maple red, func = ginkgo gold, string = moss, number = momiji pink, typeColor = pond blue,
-// property = koi orange, param = jade water, constant = wisteria, variable = rice paper.
+// Koi Maple: a Japanese koi pond in autumn. Given palette: bg #0e1033, text #fdf4ea, keywords #ff9750, functions #ff7a8a,
+// strings #ffd98a, types #9fe7a0, numbers #ffc2a8. Each is used exactly where it reaches 7:1 on every code
+// surface (selection and find/word highlights included); otherwise only its OKLCH lightness is lifted, at the same hue, until it does.
+// UI colors (sidebar, tabs, status bar, lists, selection) are derived from the background and the lead color, the keyword.
+// keyword = koi orange, func = maple red, string = ginkgo gold, number = peach koi, typeColor = moss,
+// property = pond blue, param = wisteria, constant = jade water, variable = rice paper.
 // keywordFill = keyword color behind dark text (debug status bar).
 // UI roles: accent = focus, links, buttons, cursor, active tab and badges; highlight = find matches, wordHi = word/symbol highlights.
 const dark = {
 	name: 'Koi Maple', type: 'dark', uiTheme: 'vs-dark',
-	bg: '#0c181b', bgSide: '#081417', bgDeep: '#050f12', bgWidget: '#131f22', bgInput: '#131f22',
-	lineHi: '#131f22', border: '#263032', borderStrong: '#5d6d71',
-	fg: '#deeef3', fgMuted: '#b0c2c7', fgDim: '#b0c2c7',
-	comment: '#b8c3a3', punct: '#b0c2c7', lineNo: '#b0c2c7',
-	keyword: '#ffa99a', keywordFill: '#ffa99a', accent: '#ffac73', func: '#edbf00', string: '#b1c780', number: '#ffa3ca',
-	typeColor: '#6ec8ff', property: '#ffac73', param: '#3bd4c1', constant: '#c8b3ff', variable: '#f3ede3',
-	highlight: '#fe8a2a', wordHi: '#54b2e9',
-	error: '#ffa6b3', warning: '#edbf00', info: '#6ec8ff', hint: '#c8b3ff', added: '#97cf4f',
-	onAccent: '#050f12', // text on accent/keyword filled controls
-	selection: '#006d8d52', selectionHi: '#006d8d31', listSel: '#3a200e', listHover: '#142024', listInactive: '#182427',
-	buttonHover: '#ffc8a4', secondaryBtn: '#263032', secondaryBtnHover: '#2b383b',
+	bg: '#0e1033', bgSide: '#0a0b2e', bgDeep: '#070628', bgWidget: '#14173b', bgInput: '#14173b',
+	lineHi: '#14173b', border: '#252a48', borderStrong: '#6f675c',
+	fg: '#fdf4ea', fgMuted: '#c6bcb0', fgDim: '#c6bcb0',
+	comment: '#babbdb', punct: '#c6bcb0', lineNo: '#c6bcb0',
+	keyword: '#ffaa73', keywordFill: '#ffaa73', accent: '#ffaa73', func: '#ffa5ac', string: '#ffd98a', number: '#ffc2a8',
+	typeColor: '#9fe7a0', property: '#8ac8ff', param: '#d3aeff', constant: '#3fe3d1', variable: '#ffe8d0',
+	highlight: '#ffd98a', wordHi: '#8ac8ff',
+	error: '#ffa5ab', warning: '#ffd98a', info: '#8ac8ff', hint: '#d3aeff', added: '#9fe7a0',
+	onAccent: '#070628', // text on accent/keyword filled controls
+	selection: '#994a0062', selectionHi: '#994a003b', listSel: '#401b00', listHover: '#15193c', listInactive: '#191c41',
+	buttonHover: '#ffc6a3', secondaryBtn: '#252a48', secondaryBtnHover: '#2b3157',
 	shadow: '#0000005c',
 	ansi: {
-		black: '#263032', red: '#ff7691', green: '#8cc048', yellow: '#ecbf21', blue: '#52abe0', magenta: '#f07eb2', cyan: '#3bcab9', white: '#deeef3',
-		brightBlack: '#b0c2c7', brightRed: '#ff9faf', brightGreen: '#a1d85f', brightYellow: '#ffd75e', brightBlue: '#6ac2f8', brightMagenta: '#ff9bc7', brightCyan: '#58e1cf', brightWhite: '#f4fcfe',
+		black: '#252a48', red: '#ff7586', green: '#99e99b', yellow: '#ffd98a', blue: '#8ac8ff', magenta: '#d0a8ff', cyan: '#4be2d1', white: '#fdf4ea',
+		brightBlack: '#c6bcb0', brightRed: '#ff9ea6', brightGreen: '#b6ffb6', brightYellow: '#fff4df', brightBlue: '#b7ddff', brightMagenta: '#e0c7ff', brightCyan: '#67f9e8', brightWhite: '#fef9f4',
 	},
 };
 
@@ -32,7 +34,7 @@ const TEXT_MIN = 7; // WCAG AAA for all text, with no exceptions: comments and h
 
 // Alpha (2-digit hex) of the find/word highlight fills, shared by the theme and the checks. They are kept faint
 // so every token color keeps 7:1 on them; the solid find/word borders carry the visibility.
-const HI = { find: '32', findAll: '1e', word: '24' };
+const HI = { find: '25', findAll: '16', word: '20' };
 
 // --- contrast helpers -------------------------------------------------------
 const rgba = hex => {

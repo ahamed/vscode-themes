@@ -1,21 +1,21 @@
 # Aurora Cabin
 
-A vibrant dark VS Code color theme drawn from northern lights over a snowy cabin. It starts from five scene colors, `#141C33`, `#8A6BC9`, `#5FD3A0`, `#E8B04F`, `#DCE4EE`, and keeps their hues as saturated as possible. Only their lightness moves, until every one reaches WCAG AAA contrast. The editor background is `#0b1228`.
+A vibrant dark VS Code color theme drawn from northern lights over a snowy cabin. It is built on a background of `#0b0820` and text of `#eef2ff`. Its lead color is aurora violet (`#cfa8ff`), and the sidebar, tabs, status bar, list selection and text selection are all derived from that color and the background. The given token colors are used exactly where they reach WCAG AAA on every code surface. Where one fell short inside a selection or find highlight, only its lightness was lifted, at the same hue.
 
 | Role | Color | Hex |
 |------|-------|-----|
-| Keywords, tags | Aurora violet (scene `#8A6BC9`) | `#c7b1ff` |
-| Functions | Aurora green (scene `#5FD3A0`) | `#46d69c` |
-| Strings | Window glow (scene `#E8B04F`) | `#f3b138` |
-| Numbers | Aurora pink | `#ffa0cf` |
-| Types, classes | Glacier blue | `#8fc0ff` |
-| Properties, attributes | Lichen | `#c6ea50` |
-| Parameters | Ice cyan | `#28d2ee` |
-| Constants, `true`/`null`, enum members | Hearth ember | `#ffa87f` |
-| Variables | Snow (scene `#DCE4EE`) | `#dbe4f0` |
-| Comments | Muted tint | `#b0bddc` |
+| Keywords, tags | Aurora violet | `#cfa8ff` (given `#c99bff`, lifted to reach 7:1) |
+| Functions | Ice cyan | `#66e6ff` |
+| Strings | Aurora green | `#6cffb0` |
+| Numbers | Polar pink | `#fff27a` |
+| Types, classes | Starlight | `#ff9ae0` |
+| Properties, attributes | Hearth ember | `#ffb070` |
+| Parameters | Glacier blue | `#a0c0ff` |
+| Constants, `true`/`null`, enum members | Cabin red | `#ff9f9d` |
+| Variables | Snow | `#d8e0ff` |
+| Comments | Muted tint | `#bab6d5` |
 
-The accent `#46d69c` marks focus rings, links, buttons, the cursor, the active tab and badges. Find matches use `#eeae32` and word highlights `#b593ff`. Errors use `#ffa5a6`, which is a different color from the accent, so a focus ring never reads as an error.
+The accent `#cfa8ff` marks focus rings, links, buttons, the cursor, the active tab and badges. Find matches use `#fff27a` and word highlights `#66e6ff`. Errors use `#ffa099`, which is a different color from the accent, so a focus ring never reads as an error.
 
 ## Accessibility
 

@@ -1,21 +1,21 @@
 # Saffron Souk
 
-A vibrant dark VS Code color theme drawn from a Moroccan spice market at dusk. It starts from five scene colors, `#E8A33D`, `#B5452E`, `#C98B2B`, `#2E3766`, `#5B2C3A`, and keeps their hues as saturated as possible. Only their lightness moves, until every one reaches WCAG AAA contrast. The editor background is `#10142a`.
+A vibrant dark VS Code color theme drawn from a Moroccan spice market at dusk. It is built on a background of `#1c0d07` and text of `#fff1e0`. Its lead color is saffron orange (`#ffa75b`), and the sidebar, tabs, status bar, list selection and text selection are all derived from that color and the background. The given token colors are used exactly where they reach WCAG AAA on every code surface. Where one fell short inside a selection or find highlight, only its lightness was lifted, at the same hue.
 
 | Role | Color | Hex |
 |------|-------|-----|
-| Keywords, tags | Terracotta (scene `#B5452E`) | `#ffa995` |
-| Functions | Saffron (scene `#E8A33D`) | `#ffae2c` |
-| Strings | Mint tea | `#5ed695` |
-| Numbers | Plum wine (scene `#5B2C3A`) | `#f0acbd` |
-| Types, classes | Indigo dusk (scene `#2E3766`) | `#abbcfd` |
-| Properties, attributes | Brass | `#dad000` |
-| Parameters | Zellige turquoise | `#2ad3d1` |
-| Constants, `true`/`null`, enum members | Violet | `#dbacff` |
-| Variables | Lantern cream | `#f3d8af` |
-| Comments | Muted tint | `#c1bbda` |
+| Keywords, tags | Saffron orange | `#ffa75b` (given `#ff9a3c`, lifted to reach 7:1) |
+| Functions | Paprika coral | `#ffa395` (given `#ff7b6b`, lifted to reach 7:1) |
+| Strings | Turmeric yellow | `#ffd54a` |
+| Numbers | Rose petal | `#ff9ecf` |
+| Types, classes | Mint leaf | `#b6ec6a` |
+| Properties, attributes | Zellige turquoise | `#3fe3d1` |
+| Parameters | Lavender | `#cbadff` |
+| Constants, `true`/`null`, enum members | Indigo dusk | `#9fc0ff` |
+| Variables | Lantern cream | `#f9d5b2` |
+| Comments | Muted tint | `#d6b4a4` |
 
-The accent `#ffae2c` marks focus rings, links, buttons, the cursor, the active tab and badges. Find matches use `#e2991e` and word highlights `#00c5c3`. Errors use `#ffa7ad`, which is a different color from the accent, so a focus ring never reads as an error.
+The accent `#ffa75b` marks focus rings, links, buttons, the cursor, the active tab and badges. Find matches use `#ffd54a` and word highlights `#3fe3d1`. Errors use `#ffa1a9`, which is a different color from the accent, so a focus ring never reads as an error.
 
 ## Accessibility
 

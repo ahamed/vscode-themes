@@ -1,21 +1,20 @@
 # Jaipur Doors
 
-A vibrant dark VS Code color theme drawn from Rajasthani painted doors. It starts from five scene colors, `#4FA3A0`, `#B23A48`, `#E9A43B`, `#C9D98A`, `#E8DCC4`, and keeps their hues as saturated as possible. Only their lightness moves, until every one reaches WCAG AAA contrast. The editor background is `#031a1a`.
+A vibrant dark VS Code color theme drawn from Rajasthani painted doors. It is built on a background of `#0a1650` and text of `#fff6ec`. Its lead color is pink city rose (`#ffabc7`), and the sidebar, tabs, status bar, list selection and text selection are all derived from that color and the background. The given token colors are used exactly where they reach WCAG AAA on every code surface. Where one fell short inside a selection or find highlight, only its lightness was lifted, at the same hue.
 
 | Role | Color | Hex |
 |------|-------|-----|
-| Keywords, tags | Pomegranate (scene `#B23A48`) | `#ffa8aa` |
-| Functions | Peacock teal (scene `#4FA3A0`) | `#6bcfcb` |
-| Strings | Pistachio (scene `#C9D98A`) | `#c8da7e` |
-| Numbers | Marigold (scene `#E9A43B`) | `#ffaf28` |
-| Types, classes | Blue pottery | `#a1bfff` |
-| Properties, attributes | Henna | `#ffac79` |
-| Parameters | Pink City | `#ffa1e2` |
-| Constants, `true`/`null`, enum members | Amethyst | `#cdb2ff` |
-| Variables | Lime-wash cream (scene `#E8DCC4`) | `#eadcc0` |
-| Comments | Muted tint | `#cdbe9f` |
+| Keywords, tags | Pink City rose | `#ffabc7` (given `#ffa0c0`, lifted to reach 7:1) |
+| Functions | Peacock teal | `#55f0d6` |
+| Strings | Marigold | `#ffcc4d` |
+| Numbers; constants, `true`/`null`, enum members | Henna peach | `#ffb38a` |
+| Types, classes | Pistachio | `#b9f27c` |
+| Properties, attributes | Blue pottery | `#91c8ff` |
+| Parameters | Amethyst | `#d9b4ff` |
+| Variables | Lime-wash cream | `#ffe4d0` |
+| Comments | Muted tint | `#bbc2e1` |
 
-The accent `#ffaf28` marks focus rings, links, buttons, the cursor, the active tab and badges. Find matches use `#f0a102` and word highlights `#53b8b4`. Errors use `#ffa9a2`, which is a different color from the accent, so a focus ring never reads as an error.
+The accent `#ffabc7` marks focus rings, links, buttons, the cursor, the active tab and badges. Find matches use `#ffcc4d` and word highlights `#1cf4d6`. Errors use `#ffa4fc`, which is a different color from the accent, so a focus ring never reads as an error.
 
 ## Accessibility
 

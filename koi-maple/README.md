@@ -1,21 +1,21 @@
 # Koi Maple
 
-A vibrant dark VS Code color theme drawn from a Japanese koi pond in autumn. It starts from five scene colors, `#2F3A3D`, `#E8853A`, `#F2EDE4`, `#B0392C`, `#6E7F45`, and keeps their hues as saturated as possible. Only their lightness moves, until every one reaches WCAG AAA contrast. The editor background is `#0c181b`.
+A vibrant dark VS Code color theme drawn from a Japanese koi pond in autumn. It is built on a background of `#0e1033` and text of `#fdf4ea`. Its lead color is koi orange (`#ffaa73`), and the sidebar, tabs, status bar, list selection and text selection are all derived from that color and the background. The given token colors are used exactly where they reach WCAG AAA on every code surface. Where one fell short inside a selection or find highlight, only its lightness was lifted, at the same hue.
 
 | Role | Color | Hex |
 |------|-------|-----|
-| Keywords, tags | Maple red (scene `#B0392C`) | `#ffa99a` |
-| Functions | Ginkgo gold | `#edbf00` |
-| Strings | Moss (scene `#6E7F45`) | `#b1c780` |
-| Numbers | Momiji pink | `#ffa3ca` |
-| Types, classes | Pond blue | `#6ec8ff` |
-| Properties, attributes | Koi orange (scene `#E8853A`) | `#ffac73` |
-| Parameters | Jade water | `#3bd4c1` |
-| Constants, `true`/`null`, enum members | Wisteria | `#c8b3ff` |
-| Variables | Rice paper (scene `#F2EDE4`) | `#f3ede3` |
-| Comments | Muted tint | `#b8c3a3` |
+| Keywords, tags | Koi orange | `#ffaa73` (given `#ff9750`, lifted to reach 7:1) |
+| Functions | Maple red | `#ffa5ac` (given `#ff7a8a`, lifted to reach 7:1) |
+| Strings | Ginkgo gold | `#ffd98a` |
+| Numbers | Peach koi | `#ffc2a8` |
+| Types, classes | Moss | `#9fe7a0` |
+| Properties, attributes | Pond blue | `#8ac8ff` |
+| Parameters | Wisteria | `#d3aeff` |
+| Constants, `true`/`null`, enum members | Jade water | `#3fe3d1` |
+| Variables | Rice paper | `#ffe8d0` |
+| Comments | Muted tint | `#babbdb` |
 
-The accent `#ffac73` marks focus rings, links, buttons, the cursor, the active tab and badges. Find matches use `#fe8a2a` and word highlights `#54b2e9`. Errors use `#ffa6b3`, which is a different color from the accent, so a focus ring never reads as an error.
+The accent `#ffaa73` marks focus rings, links, buttons, the cursor, the active tab and badges. Find matches use `#ffd98a` and word highlights `#8ac8ff`. Errors use `#ffa5ab`, which is a different color from the accent, so a focus ring never reads as an error.
 
 ## Accessibility
 

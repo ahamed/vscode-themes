@@ -1,20 +1,20 @@
 # Rickshaw
 
-A vibrant dark VS Code color theme drawn from Bangladeshi rickshaw art. It starts from five scene colors, `#127C7A`, `#E2477C`, `#F3C623`, `#4CAF50`, `#1E2A3A`, and keeps their hues as saturated as possible. Only their lightness moves, until every one reaches WCAG AAA contrast. The editor background is `#0b1626`.
+A vibrant dark VS Code color theme drawn from Bangladeshi rickshaw art. It is built on a background of `#190a1c` and text of `#ffffff`. Its lead color is hot pink (`#ff9adc`), and the sidebar, tabs, status bar, list selection and text selection are all derived from that color and the background. The given token colors are used exactly where they reach WCAG AAA on every code surface. Where one fell short inside a selection or find highlight, only its lightness was lifted, at the same hue.
 
 | Role | Color | Hex |
 |------|-------|-----|
-| Keywords, tags | Hot pink (scene `#E2477C`) | `#ffa5bb` |
-| Functions | Rickshaw yellow (scene `#F3C623`) | `#f5c600` |
-| Strings | Paddy green (scene `#4CAF50`) | `#61d765` |
-| Numbers; constants, `true`/`null`, enum members | Marigold orange | `#ffab79` |
-| Types, classes | Peacock teal (scene `#127C7A`) | `#62d0cc` |
-| Properties, attributes | Sky blue | `#7fc5ff` |
-| Parameters | Lilac | `#cbb2ff` |
-| Variables | Tin white | `#e7f0f9` |
-| Comments | Muted tint | `#afc0dd` |
+| Keywords, tags | Hot pink | `#ff9adc` (given `#ff6fd2`, lifted to reach 7:1) |
+| Functions | Sky blue | `#62d2ff` |
+| Strings | Neon lime | `#d4ff4a` |
+| Numbers; constants, `true`/`null`, enum members | Tangerine | `#ffa48a` (given `#ff8a6a`, lifted to reach 7:1) |
+| Types, classes | Rickshaw yellow | `#ffe54a` |
+| Properties, attributes | Violet | `#bdb2ff` |
+| Parameters | Mint | `#5fffc0` |
+| Variables | Blush white | `#ffe0f0` |
+| Comments | Muted tint | `#c9b4cf` |
 
-The accent `#f5c600` marks focus rings, links, buttons, the cursor, the active tab and badges. Find matches use `#ff8a3c` and word highlights `#49b8b5`. Errors use `#ffa89f`, which is a different color from the accent, so a focus ring never reads as an error.
+The accent `#ff9adc` marks focus rings, links, buttons, the cursor, the active tab and badges. Find matches use `#ffe54a` and word highlights `#62d2ff`. Errors use `#ffa399`, which is a different color from the accent, so a focus ring never reads as an error.
 
 ## Accessibility
 

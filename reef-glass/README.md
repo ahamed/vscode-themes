@@ -1,21 +1,21 @@
 # Reef Glass
 
-A vibrant dark VS Code color theme drawn from a coral reef under shallow water. It starts from five scene colors, `#4FB8B0`, `#F28C7E`, `#9CCFB4`, `#E3C27A`, `#1F4E5F`, and keeps their hues as saturated as possible. Only their lightness moves, until every one reaches WCAG AAA contrast. The editor background is `#001923`.
+A vibrant dark VS Code color theme drawn from a coral reef under shallow water. It is built on a background of `#03202b` and text of `#e8fbff`. Its lead color is coral (`#ffafb0`), and the sidebar, tabs, status bar, list selection and text selection are all derived from that color and the background. The given token colors are used exactly where they reach WCAG AAA on every code surface. Where one fell short inside a selection or find highlight, only its lightness was lifted, at the same hue.
 
 | Role | Color | Hex |
 |------|-------|-----|
-| Keywords, tags | Coral (scene `#F28C7E`) | `#ffa89b` |
-| Functions | Sea glass (scene `#4FB8B0`) | `#52d1c7` |
-| Strings | Sea foam (scene `#9CCFB4`) | `#96d1b2` |
-| Numbers | Sand (scene `#E3C27A`) | `#e7c16c` |
-| Types, classes | Lagoon blue | `#86c4ff` |
-| Properties, attributes | Anemone pink | `#ffa1d3` |
-| Parameters | Kelp lime | `#c2e25b` |
-| Constants, `true`/`null`, enum members | Urchin violet | `#c3b4ff` |
-| Variables | Shallows | `#cbeff1` |
-| Comments | Muted tint | `#9cc5cd` |
+| Keywords, tags | Coral | `#ffafb0` (given `#ff8a8f`, lifted to reach 7:1) |
+| Functions | Lagoon blue | `#55d8ff` |
+| Strings | Sea foam | `#7dffd6` |
+| Numbers | Urchin violet | `#d6b6ff` (given `#d4b2ff`, lifted to reach 7:1) |
+| Types, classes | Sunlit sand | `#ffe36e` |
+| Properties, attributes | Periwinkle | `#adc3ff` |
+| Parameters | Kelp lime | `#a9f359` |
+| Constants, `true`/`null`, enum members | Anemone pink | `#ffa9e3` |
+| Variables | Shallows | `#c0f0ff` |
+| Comments | Muted tint | `#a5cad9` |
 
-The accent `#52d1c7` marks focus rings, links, buttons, the cursor, the active tab and badges. Find matches use `#e7c16c` and word highlights `#56afff`. Errors use `#ffa6af`, which is a different color from the accent, so a focus ring never reads as an error.
+The accent `#ffafb0` marks focus rings, links, buttons, the cursor, the active tab and badges. Find matches use `#ffe36e` and word highlights `#55d8ff`. Errors use `#ffb37f`, which is a different color from the accent, so a focus ring never reads as an error.
 
 ## Accessibility
 
