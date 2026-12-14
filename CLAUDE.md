@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Layout
 
-This folder holds nine separate VS Code color-theme extensions: `nebula-pillars/` (dark + light, WCAG AA), `fulera/` (dark + light, WCAG AAA), `filament/` (dark only, WCAG AAA with documented exceptions), and six dark scene themes held to strict WCAG AAA with no exceptions: `saffron-souk/`, `reef-glass/`, `koi-maple/`, `aurora-cabin/`, `jaipur-doors/` and `rickshaw/` (extension name `rickshaw-art`). Each is its own package with no dependencies and no shared code; run commands from inside the theme's folder. The repo is github.com/ahamed/vscode-themes.
+This folder holds ten separate VS Code color-theme extensions: `nebula-pillars/` (dark + light, WCAG AA), `fulera/` (dark + light, WCAG AAA), `filament/` (dark only, WCAG AAA with documented exceptions), six dark scene themes held to strict WCAG AAA with no exceptions: `saffron-souk/`, `reef-glass/`, `koi-maple/`, `aurora-cabin/`, `jaipur-doors/` and `rickshaw/` (extension name `rickshaw-art`), and `emerald-hush/` (dark only, code at 5.5:1, comments and UI at AA 4.5:1, with a pale status bar). Each is its own package with no dependencies and no shared code; run commands from inside the theme's folder. The repo is github.com/ahamed/vscode-themes.
 
 ## Commands (per theme folder)
 
@@ -28,7 +28,11 @@ Publishing to the Marketplace (publisher `ahamed`) runs from GitHub Actions via 
 5. **`build(p)`**: maps palette roles to `colors` (workbench), `tokenColors` (TextMate scopes) and `semanticTokenColors`.
 6. **Run**: if any check fails it prints each `FAIL` and exits 1 without writing anything; otherwise it writes the JSON files.
 
-The scripts were copied from one another (the six scene themes from Filament's), so a structural fix (a new workbench key, a scope, a check) usually belongs in all three; apply it per file, since the role names differ.
+The scripts were copied from one another (the six scene themes from Filament's, Emerald Hush from Reef Glass's), so a structural fix (a new workbench key, a scope, a check) usually belongs in all of them; apply it per file, since the role names differ.
+
+## Asking questions
+
+When grilling or clarifying a design (e.g. `/grill-me`), ask one question at a time through the AskUserQuestion dialog, not as a numbered list in chat. Put the recommended option first, marked "(Recommended)", and wait for each answer before asking the next.
 
 ## Design rules the READMEs commit to
 

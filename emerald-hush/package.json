@@ -1,0 +1,53 @@
+{
+	"name": "emerald-hush",
+	"displayName": "Emerald Hush",
+	"description": "A calm, dreamy dark color theme: emerald light in near-black, with clearly separated jewel-tone code colors at WCAG AA or better.",
+	"version": "1.0.0",
+	"publisher": "ahamed",
+	"license": "MIT",
+	"icon": "icon.png",
+	"galleryBanner": {
+		"color": "#07140f",
+		"theme": "dark"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/ahamed/vscode-themes.git",
+		"directory": "emerald-hush"
+	},
+	"bugs": {
+		"url": "https://github.com/ahamed/vscode-themes/issues"
+	},
+	"homepage": "https://github.com/ahamed/vscode-themes/tree/main/emerald-hush#readme",
+	"engines": {
+		"vscode": "^1.90.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"keywords": [
+		"theme",
+		"color theme",
+		"dark",
+		"accessible",
+		"wcag",
+		"green",
+		"emerald",
+		"mint",
+		"calm",
+		"minimal",
+		"dreamy"
+	],
+	"scripts": {
+		"build": "node scripts/build.mjs"
+	},
+	"contributes": {
+		"themes": [
+			{
+				"label": "Emerald Hush",
+				"uiTheme": "vs-dark",
+				"path": "./themes/emerald-hush-color-theme.json"
+			}
+		]
+	}
+}

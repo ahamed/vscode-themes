@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<defs><clipPath id="c"><rect width="128" height="128" rx="26"/></clipPath>
+<radialGradient id="bg" cx=".5" cy=".5" r=".75"><stop offset="0" stop-color="#0B1E17"/><stop offset="1" stop-color="#030A08"/></radialGradient>
+<radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#5EBE97" stop-opacity=".35"/><stop offset="1" stop-color="#5EBE97" stop-opacity="0"/></radialGradient>
+<linearGradient id="table" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7FD9B2"/><stop offset=".55" stop-color="#2E7D5B"/><stop offset="1" stop-color="#174D38"/></linearGradient></defs>
+<g clip-path="url(#c)"><rect width="128" height="128" fill="url(#bg)"/>
+<ellipse cx="64" cy="64" rx="58" ry="52" fill="url(#halo)"/>
+<!-- emerald cut: an octagon of step facets around a rectangular table -->
+<g stroke="#030A08" stroke-width="1.2" stroke-linejoin="round">
+<polygon points="40,26 88,26 78,38 50,38" fill="#5EBE97"/>
+<polygon points="88,26 102,40 90,48 78,38" fill="#D6F7E8"/>
+<polygon points="102,40 102,88 90,80 90,48" fill="#2E7D5B"/>
+<polygon points="102,88 88,102 78,90 90,80" fill="#174D38"/>
+<polygon points="88,102 40,102 50,90 78,90" fill="#0E3B2E"/>
+<polygon points="40,102 26,88 38,80 50,90" fill="#174D38"/>
+<polygon points="26,88 26,40 38,48 38,80" fill="#2E7D5B"/>
+<polygon points="26,40 40,26 50,38 38,48" fill="#5EBE97"/>
+<polygon points="50,38 78,38 90,48 90,80 78,90 50,90 38,80 38,48" fill="url(#table)"/>
+</g>
+<polygon points="52,44 70,44 58,58 46,58" fill="#D6F7E8" opacity=".35"/>
+<circle cx="106" cy="22" r="2.2" fill="#D6F7E8"/><path d="M106 14v16M98 22h16" stroke="#D6F7E8" stroke-width="1" stroke-linecap="round" opacity=".8"/></g>
+</svg>
