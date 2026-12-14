@@ -2,34 +2,34 @@
 // pair misses its target (5.5:1 for code, 4.5:1 for comments and UI text, 3:1 for UI boundaries). Run: node scripts/build.mjs
 import { writeFileSync } from 'node:fs';
 
-// Emerald Hush: emerald light in near-black. Source palette: #071D16, #0E3B2E, #174D38, #2E7D5B, #5EBE97, #D6F7E8.
-// No theme can paint a gradient, so near-black green steps are spread across the workbench instead:
-// title/activity bar (bgDeep) -> sidebar, panel, tab strip (bgSide) -> editor (bg) -> widgets (bgWidget).
-// Code uses emerald plus jewel tones, each role on its own hue so neighbours stay distinguishable: mint control
-// keywords (import/export/if/return), aqua declarations (function/const/class), lime functions, sky types,
-// pale gold numbers/constants, lilac strings. Errors are coral and warnings amber, never green.
-// accent = the mint glow #5EBE97: cursor, focus ring, active tab/activity border, badges, buttons, links.
+// Emerald Hush: neon jewel tones glowing over midnight emerald. Source palette: #071D16, #0E3B2E, #174D38, #2E7D5B, #5EBE97, #D6F7E8.
+// No theme can paint a gradient, so dark emerald steps are spread across the workbench instead:
+// title/activity bar (bgDeep) -> sidebar, panel, tab strip (bgSide) -> editor #03110C (bg) -> widgets (bgWidget).
+// Code is neon and each role has its own hue: emerald control keywords (import/export/if/return), aqua declarations
+// (function/const/class), yellow functions, lime numbers/constants, hot rose strings, electric blue types, orange params.
+// Errors are red and warnings amber.
+// accent = the neon emerald glow #1AFFA3: cursor, focus ring, active tab/activity border, badges, buttons, links.
 // The status bar is inverted: the palest pill #D6F7E8 with near-black green text.
 // keywordFill = filled background behind dark text (debug status bar). onAccent = text on accent/filled controls.
 // UI roles: highlight = find matches, wordHi = word/symbol highlights.
 const dark = {
 	name: 'Emerald Hush', type: 'dark', uiTheme: 'vs-dark',
-	bg: '#07140f', bgSide: '#050f0c', bgDeep: '#030a08', bgWidget: '#0b1e17', bgInput: '#0b1e17',
-	lineHi: '#0b1b15', border: '#15362a', borderStrong: '#3f8a6b',
+	bg: '#03110c', bgSide: '#020c09', bgDeep: '#010806', bgWidget: '#081c15', bgInput: '#081c15',
+	lineHi: '#071a13', border: '#174d38', borderStrong: '#3f9a75',
 	fg: '#bcd1c7', fgMuted: '#9db8ad', fgDim: '#8fab9f',
-	comment: '#7f9c91', punct: '#9db8ad', lineNo: '#7f9c91',
-	keyword: '#5fd3a0', storage: '#4fc8e3', keywordFill: '#5fd3a0', accent: '#5ebe97', func: '#b4e37c', string: '#dcaee8', number: '#f0d46e',
-	typeColor: '#a3b1f7', property: '#7fd8c4', param: '#f2bc9e', constant: '#f0d46e', variable: '#bcd1c7',
-	highlight: '#f0d46e', wordHi: '#4fc8e3',
-	error: '#f59a8a', warning: '#f2b56b', info: '#a3b1f7', hint: '#dcaee8', added: '#5fd3a0',
-	onAccent: '#030a08', // text on accent/keyword filled controls
-	statusBg: '#d6f7e8', statusFg: '#06140f', statusHover: '#c0ebd7', statusActive: '#a9dfc6',
-	selection: '#2e7d5b47', selectionHi: '#2e7d5b2b', listSel: '#0f2e23', listHover: '#0a1b15', listInactive: '#0d241c',
-	buttonHover: '#82d3b0', secondaryBtn: '#15362a', secondaryBtnHover: '#1a4133',
+	comment: '#6fae96', punct: '#a6d4c0', lineNo: '#6fae96',
+	keyword: '#1affa3', storage: '#00e5ff', keywordFill: '#1affa3', accent: '#1affa3', func: '#ffe226', string: '#ff7aab', number: '#9dff3d',
+	typeColor: '#5ca8ff', property: '#2bffd5', param: '#ff9a5c', constant: '#9dff3d', variable: '#bcd1c7',
+	highlight: '#ffe226', wordHi: '#00e5ff',
+	error: '#ff8080', warning: '#ffb020', info: '#5ca8ff', hint: '#ff7aab', added: '#1affa3',
+	onAccent: '#010806', // text on accent/keyword filled controls
+	statusBg: '#d6f7e8', statusFg: '#010806', statusHover: '#c0ebd7', statusActive: '#a9dfc6',
+	selection: '#2e7d5b3d', selectionHi: '#2e7d5b26', listSel: '#0b2a1f', listHover: '#061711', listInactive: '#092219',
+	buttonHover: '#7affc8', secondaryBtn: '#174d38', secondaryBtnHover: '#1c5a42',
 	shadow: '#00000080',
 	ansi: {
-		black: '#15362a', red: '#f59a8a', green: '#5fd3a0', yellow: '#f0d46e', blue: '#a3b1f7', magenta: '#dcaee8', cyan: '#4fc8e3', white: '#bcd1c7',
-		brightBlack: '#8fab9f', brightRed: '#f9bdb2', brightGreen: '#a2e8c8', brightYellow: '#f2e4b4', brightBlue: '#b8daf7', brightMagenta: '#ddd2f7', brightCyan: '#a8e2ec', brightWhite: '#eaf5f0',
+		black: '#174d38', red: '#ff8080', green: '#1affa3', yellow: '#ffe226', blue: '#5ca8ff', magenta: '#ff7aab', cyan: '#00e5ff', white: '#bcd1c7',
+		brightBlack: '#8fab9f', brightRed: '#ff9090', brightGreen: '#8affcf', brightYellow: '#fff07a', brightBlue: '#8cc2ff', brightMagenta: '#ff9fc4', brightCyan: '#7af0ff', brightWhite: '#eaf5f0',
 	},
 };
 
@@ -38,7 +38,7 @@ const SOFT_MIN = 4.5; // WCAG AA: comments, UI text, terminal colors
 
 // Alpha (2-digit hex) of the find/word highlight fills, shared by the theme and the checks. They are kept faint
 // so every token color keeps its target on them; the solid find/word borders carry the visibility.
-const HI = { find: '20', findAll: '13', word: '1a' };
+const HI = { find: '1a', findAll: '10', word: '14' };
 
 // --- contrast helpers -------------------------------------------------------
 const rgba = hex => {
@@ -281,15 +281,15 @@ function build(p) {
 		{ scope: ['entity.name.function', 'support.function', 'meta.function-call entity.name.function', 'variable.function',
 			'entity.name.function.member', 'support.function.builtin', 'markup.underline.link', 'string.other.link'], settings: { foreground: p.func } },
 		{ scope: ['entity.name.type', 'entity.name.class', 'entity.name.struct', 'entity.name.enum', 'entity.name.interface', 'support.class',
-			'support.type', 'entity.other.inherited-class', 'entity.name.namespace', 'entity.name.module', 'storage.type.java', 'storage.type.cs', 'support.type.primitive',
+			'support.type', 'entity.other.inherited-class', 'entity.name.namespace', 'entity.name.module', 'storage.type.java', 'storage.type.cs', 'support.type.primitive', 'keyword.other.type',
 			'meta.decorator', 'entity.name.function.decorator', 'punctuation.decorator', 'entity.name.type.parameter'], settings: { foreground: p.typeColor } },
 		{ scope: ['variable', 'variable.other.readwrite', 'meta.definition.variable', 'support.variable'], settings: { foreground: p.variable } },
 		{ scope: ['variable.parameter', 'meta.parameter'], settings: { foreground: p.param } },
-		// The `@` of a JSDoc tag (`@param`) takes the tag's keyword mint instead of punctuation grey.
-		{ scope: ['punctuation.definition.block.tag.jsdoc'], settings: { foreground: p.keyword } },
+		// The `@` of a JSDoc tag (`@param`) takes the tag's declaration aqua instead of punctuation grey.
+		{ scope: ['punctuation.definition.block.tag.jsdoc'], settings: { foreground: p.storage } },
 		// The `$` sigil (PHP, shell, Perl) takes its variable's color instead of punctuation grey.
 		{ scope: ['punctuation.definition.variable'], settings: { foreground: p.variable } },
-		{ scope: ['variable.language punctuation.definition.variable'], settings: { foreground: p.keyword } },
+		{ scope: ['variable.language punctuation.definition.variable'], settings: { foreground: p.storage } },
 		{ scope: ['variable.parameter punctuation.definition.variable'], settings: { foreground: p.param } },
 		{ scope: ['variable.other.property', 'variable.other.object.property', 'support.variable.property', 'meta.object-literal.key',
 			'support.type.property-name', 'entity.other.attribute-name', 'entity.name.tag.yaml', 'meta.property-name'], settings: { foreground: p.property } },
