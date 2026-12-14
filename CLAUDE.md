@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Layout
 
-This folder holds ten separate VS Code color-theme extensions: `nebula-pillars/` (dark + light, WCAG AA), `fulera/` (dark + light, WCAG AAA), `filament/` (dark only, WCAG AAA with documented exceptions), six dark scene themes held to strict WCAG AAA with no exceptions: `saffron-souk/`, `reef-glass/`, `koi-maple/`, `aurora-cabin/`, `jaipur-doors/` and `rickshaw/` (extension name `rickshaw-art`), and `emerald-hush/` (dark only, code at 5.5:1, comments and UI at AA 4.5:1, with a pale status bar). Each is its own package with no dependencies and no shared code; run commands from inside the theme's folder. The repo is github.com/ahamed/vscode-themes.
+This folder holds ten separate VS Code color-theme extensions: `nebula-pillars/` (dark + light, WCAG AA), `fulera/` (dark + light, WCAG AAA), `filament/` (dark only, WCAG AAA with documented exceptions), six dark scene themes held to strict WCAG AAA with no exceptions: `saffron-souk/`, `reef-glass/`, `koi-maple/`, `aurora-cabin/`, `jaipur-doors/` and `rickshaw/` (extension name `rickshaw-art`), and `emerald-hush/` (two dark variants, gray default and green-tinted Forest; code at 5.5:1, comments and UI at AA 4.5:1, with a pale status bar). Each is its own package with no dependencies and no shared code; run commands from inside the theme's folder. The repo is github.com/ahamed/vscode-themes.
 
 ## Commands (per theme folder)
 

@@ -1,13 +1,13 @@
 {
 	"name": "emerald-hush",
 	"displayName": "Emerald Hush",
-	"description": "A vivid dark color theme: neon jewel tones glowing over midnight emerald, with clearly separated code colors at WCAG AA or better.",
-	"version": "1.1.0",
+	"description": "A calm dark color theme with emerald jewel-tone code colors, in neutral gray or a faint forest green, at WCAG AA or better.",
+	"version": "1.2.0",
 	"publisher": "ahamed",
 	"license": "MIT",
 	"icon": "icon.png",
 	"galleryBanner": {
-		"color": "#03110c",
+		"color": "#161616",
 		"theme": "dark"
 	},
 	"repository": {
@@ -47,6 +47,11 @@
 				"label": "Emerald Hush",
 				"uiTheme": "vs-dark",
 				"path": "./themes/emerald-hush-color-theme.json"
+			},
+			{
+				"label": "Emerald Hush Forest",
+				"uiTheme": "vs-dark",
+				"path": "./themes/emerald-hush-forest-color-theme.json"
 			}
 		]
 	}

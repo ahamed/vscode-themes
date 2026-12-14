@@ -1,37 +1,58 @@
-// Builds themes/emerald-hush-color-theme.json from the palette below and fails if any text/background
-// pair misses its target (5.5:1 for code, 4.5:1 for comments and UI text, 3:1 for UI boundaries). Run: node scripts/build.mjs
+// Builds the two Emerald Hush themes (gray default, Forest green tint) from the palettes below and fails if any
+// text/background pair misses its target (5.5:1 for code, 4.5:1 for comments and UI text, 3:1 for UI boundaries).
+// Run: node scripts/build.mjs
 import { writeFileSync } from 'node:fs';
 
-// Emerald Hush: neon jewel tones glowing over midnight emerald. Source palette: #071D16, #0E3B2E, #174D38, #2E7D5B, #5EBE97, #D6F7E8.
-// No theme can paint a gradient, so dark emerald steps are spread across the workbench instead:
-// title/activity bar (bgDeep) -> sidebar, panel, tab strip (bgSide) -> editor #03110C (bg) -> widgets (bgWidget).
-// Code is neon and each role has its own hue: emerald control keywords (import/export/if/return), aqua declarations
+// Emerald Hush: emerald jewel tones on a calm dark surface. Source palette: #071D16, #0E3B2E, #174D38, #2E7D5B, #5EBE97, #D6F7E8.
+// Two variants share everything but the surfaces and the five brightest code colors:
+//   Emerald Hush (default): neutral gray #161616, so code colors read true and stay separable for red-green color blindness.
+//   Emerald Hush Forest: the same gray with a whisper of green, #121C17.
+// No theme can paint a gradient, so surfaces step across the workbench instead:
+// title/activity bar (bgDeep) -> sidebar, panel, tab strip (bgSide) -> editor (bg) -> widgets (bgWidget).
+// Each code role has its own hue: emerald control keywords (import/export/if/return), aqua declarations
 // (function/const/class), yellow functions, lime numbers/constants, hot rose strings, electric blue types, orange params.
-// Errors are red and warnings amber.
+// The five brightest (keyword, storage, func, number, property) are toned down to about 10.5:1 on the editor:
+// full neon on a dark surface reaches 15:1, which glares and blurs over a long session. Errors are red, warnings amber.
 // accent = the neon emerald glow #1AFFA3: cursor, focus ring, active tab/activity border, badges, buttons, links.
 // The status bar is inverted: the palest pill #D6F7E8 with near-black green text.
 // keywordFill = filled background behind dark text (debug status bar). onAccent = text on accent/filled controls.
 // UI roles: highlight = find matches, wordHi = word/symbol highlights.
-const dark = {
-	name: 'Emerald Hush', type: 'dark', uiTheme: 'vs-dark',
-	bg: '#03110c', bgSide: '#020c09', bgDeep: '#010806', bgWidget: '#081c15', bgInput: '#081c15',
-	lineHi: '#071a13', border: '#174d38', borderStrong: '#3f9a75',
-	fg: '#bcd1c7', fgMuted: '#9db8ad', fgDim: '#8fab9f',
-	comment: '#6fae96', punct: '#a6d4c0', lineNo: '#6fae96',
-	keyword: '#1affa3', storage: '#00e5ff', keywordFill: '#1affa3', accent: '#1affa3', func: '#ffe226', string: '#ff7aab', number: '#9dff3d',
-	typeColor: '#5ca8ff', property: '#2bffd5', param: '#ff9a5c', constant: '#9dff3d', variable: '#bcd1c7',
-	highlight: '#ffe226', wordHi: '#00e5ff',
+const shared = {
+	type: 'dark', uiTheme: 'vs-dark',
+	border: '#174d38', borderStrong: '#3f9a75',
+	comment: '#6fae96', lineNo: '#6fae96',
+	keywordFill: '#1affa3', accent: '#1affa3', string: '#ff7aab',
+	typeColor: '#5ca8ff', param: '#ff9a5c',
 	error: '#ff8080', warning: '#ffb020', info: '#5ca8ff', hint: '#ff7aab', added: '#1affa3',
 	onAccent: '#010806', // text on accent/keyword filled controls
 	statusBg: '#d6f7e8', statusFg: '#010806', statusHover: '#c0ebd7', statusActive: '#a9dfc6',
-	selection: '#2e7d5b3d', selectionHi: '#2e7d5b26', listSel: '#0b2a1f', listHover: '#061711', listInactive: '#092219',
+	selection: '#2e7d5b3d', selectionHi: '#2e7d5b26',
 	buttonHover: '#7affc8', secondaryBtn: '#174d38', secondaryBtnHover: '#1c5a42',
 	shadow: '#00000080',
-	ansi: {
-		black: '#174d38', red: '#ff8080', green: '#1affa3', yellow: '#ffe226', blue: '#5ca8ff', magenta: '#ff7aab', cyan: '#00e5ff', white: '#bcd1c7',
-		brightBlack: '#8fab9f', brightRed: '#ff9090', brightGreen: '#8affcf', brightYellow: '#fff07a', brightBlue: '#8cc2ff', brightMagenta: '#ff9fc4', brightCyan: '#7af0ff', brightWhite: '#eaf5f0',
-	},
 };
+const ansi = (p, extra) => ({
+	black: '#3a3a3a', red: '#ff8080', green: p.keyword, yellow: p.func, blue: '#5ca8ff', magenta: '#ff7aab', cyan: p.storage, white: p.fg,
+	brightBlack: p.fgDim, brightRed: '#ff9090', brightGreen: '#8affcf', brightYellow: '#fff07a', brightBlue: '#8cc2ff', brightMagenta: '#ff9fc4', brightCyan: '#7af0ff', brightWhite: '#eeeeee',
+	...extra,
+});
+
+const grayBase = {
+	...shared, name: 'Emerald Hush', file: 'emerald-hush-color-theme.json',
+	bg: '#161616', bgSide: '#121212', bgDeep: '#0e0e0e', bgWidget: '#1f1f1f', bgInput: '#1f1f1f', lineHi: '#1c1c1c',
+	fg: '#c6c6c6', fgMuted: '#a8a8a8', fgDim: '#999999', punct: '#b4b4b4', variable: '#c6c6c6',
+	keyword: '#00e087', storage: '#00d8f2', func: '#e1c400', number: '#7bdb00', constant: '#7bdb00', property: '#00ddb5',
+	listSel: '#1f2b26', listHover: '#1c1c1c', listInactive: '#222222',
+};
+const gray = { ...grayBase, highlight: grayBase.func, wordHi: grayBase.storage, ansi: ansi(grayBase) };
+
+const forestBase = {
+	...shared, name: 'Emerald Hush Forest', file: 'emerald-hush-forest-color-theme.json',
+	bg: '#121c17', bgSide: '#0e1612', bgDeep: '#0b120e', bgWidget: '#1a2620', bgInput: '#1a2620', lineHi: '#17221c',
+	fg: '#bcd1c7', fgMuted: '#9db8ad', fgDim: '#8fab9f', punct: '#a6d4c0', variable: '#bcd1c7',
+	keyword: '#00e48a', storage: '#00dbf5', func: '#e4c700', number: '#7fdf00', constant: '#7fdf00', property: '#00e1b8',
+	listSel: '#1c2e25', listHover: '#17221c', listInactive: '#1b2721',
+};
+const forest = { ...forestBase, highlight: forestBase.func, wordHi: forestBase.storage, ansi: ansi(forestBase, { black: '#174d38', brightWhite: '#eaf5f0' }) };
 
 const CODE_MIN = 5.5; // between AA and AAA, by request: every code color on every code surface
 const SOFT_MIN = 4.5; // WCAG AA: comments, UI text, terminal colors
@@ -317,8 +338,9 @@ function build(p) {
 }
 
 // --- run -------------------------------------------------------------------
+const themes = [gray, forest];
 let failed = 0;
-for (const p of [dark]) {
+for (const p of themes) {
 	for (const [what, fg, on, bg, min] of checks(p)) {
 		const r = ratio(fg, bg);
 		if (r < min) { failed++; console.error(`FAIL ${p.name}: ${what} ${fg} on ${on} ${bg} = ${r.toFixed(2)} (< ${min})`); }
@@ -327,5 +349,5 @@ for (const p of [dark]) {
 if (failed) { console.error(`${failed} contrast check(s) failed; themes not written.`); process.exit(1); }
 
 const root = new URL('..', import.meta.url);
-writeFileSync(new URL('themes/emerald-hush-color-theme.json', root), JSON.stringify(build(dark), null, '\t') + '\n');
-console.log(`All ${checks(dark).length} contrast checks pass. Wrote themes/emerald-hush-color-theme.json.`);
+for (const p of themes) writeFileSync(new URL(`themes/${p.file}`, root), JSON.stringify(build(p), null, '\t') + '\n');
+console.log(`All ${themes.reduce((n, p) => n + checks(p).length, 0)} contrast checks pass. Wrote ${themes.map(p => `themes/${p.file}`).join(', ')}.`);

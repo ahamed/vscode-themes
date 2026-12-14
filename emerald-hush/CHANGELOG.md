@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.2.0 - 2026-12-15
+
+Easier on the eyes for long sessions.
+
+- Emerald Hush is now a neutral gray editor, `#161616`, with `#0E0E0E` title and activity bars, `#121212` sidebar and panel, and `#1F1F1F` widgets. The main text is soft gray `#C6C6C6`.
+- New variant, Emerald Hush Forest: the same layout with a faint green tint, `#121C17` editor, and the pale mist text `#BCD1C7`.
+- The five brightest code colors are toned down to about 10.5:1 on the editor, keeping their hues: control keywords, declarations, functions, numbers and constants, and properties. Full neon reached 15:1 on the old near-black editor and glared.
+- The terminal's green, yellow and cyan follow the toned-down code colors.
+- Contrast targets are unchanged: 5.5:1 for code on every surface, WCAG AA (4.5:1) for comments, UI text and terminal colors.
+
 ## 1.1.0 - 2026-12-15
 
 A vivid redesign, closer to the glowing Midnight Emerald palette.
