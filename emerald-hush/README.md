@@ -26,7 +26,7 @@ Two touches set it apart:
 | Text, variables | Soft gray / pale mist | `#c6c6c6` | `#bcd1c7` |
 | Control keywords (`import`, `export`, `use`, `if`, `return`), tags | Emerald | `#00e087` | `#00e48a` |
 | Declarations (`function`, `const`, `class`, `public`, `new`, `this`) | Aqua | `#00d8f2` | `#00dbf5` |
-| Functions | Yellow | `#e1c400` | `#e4c700` |
+| Functions | Spring green | `#8dff9e` | `#8dff9e` |
 | Types, classes, namespaces, primitive types | Electric blue | `#5ca8ff` | `#5ca8ff` |
 | Strings | Hot rose | `#ff7aab` | `#ff7aab` |
 | Numbers, constants, `true`/`null` | Lime | `#7bdb00` | `#7fdf00` |
@@ -34,7 +34,7 @@ Two touches set it apart:
 | Properties, attributes | Turquoise | `#00ddb5` | `#00e1b8` |
 | Comments | Muted moss | `#6fae96` | `#6fae96` |
 
-Find matches use the function yellow and word highlights the declaration aqua. Errors use red `#ff8080` and warnings amber `#ffb020`. Neither is green, so a focus ring never reads as an error.
+Find matches use sunflower yellow `#ffd23f` and word highlights the declaration aqua. Errors use red `#ff8080` and warnings amber `#ffb020`. Neither is green, so a focus ring never reads as an error.
 
 ## Accessibility
 
@@ -44,7 +44,7 @@ The targets sit between WCAG AA and AAA, by design:
 - **Comments and UI text: 4.5:1 or more (AA).** This covers comments on every code surface, plus text on the sidebar, status bar, lists, inputs and buttons, and all 15 visible ANSI colors on the terminal.
 - **Boundaries: 3:1 or more.** Focus rings, input borders and the cursor meet this.
 
-The brightest code colors are held to about 10.5:1 on the editor rather than full neon (which reaches 15:1 on a dark surface), and the editor is a soft dark gray rather than near-black. Both cut glare and blur on long sessions. Nothing in code is bold or italic; only Markdown italics stay italic.
+The editor is a soft dark gray rather than near-black, and most bright code colors are held to about 10.5:1 rather than full neon (which reaches 15:1 on a dark surface). Both cut glare and blur on long sessions. Function names are the exception: a bright spring green at about 14.5:1, by choice. Nothing in code is bold or italic; only Markdown italics stay italic.
 
 ## Editing
 

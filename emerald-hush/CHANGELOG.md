@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.0 - 2026-12-17
+
+- Function names are now a bright spring green `#8DFF9E` in both variants, replacing the toned-down yellow, which looked olive and dull.
+- Find matches and the terminal's yellow are now a clean sunflower yellow `#FFD23F`.
+
 ## 1.2.0 - 2026-12-15
 
 Easier on the eyes for long sessions.

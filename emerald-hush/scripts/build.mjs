@@ -10,9 +10,10 @@ import { writeFileSync } from 'node:fs';
 // No theme can paint a gradient, so surfaces step across the workbench instead:
 // title/activity bar (bgDeep) -> sidebar, panel, tab strip (bgSide) -> editor (bg) -> widgets (bgWidget).
 // Each code role has its own hue: emerald control keywords (import/export/if/return), aqua declarations
-// (function/const/class), yellow functions, lime numbers/constants, hot rose strings, electric blue types, orange params.
-// The five brightest (keyword, storage, func, number, property) are toned down to about 10.5:1 on the editor:
-// full neon on a dark surface reaches 15:1, which glares and blurs over a long session. Errors are red, warnings amber.
+// (function/const/class), spring green functions, lime numbers/constants, hot rose strings, electric blue types, orange params.
+// Four of the brightest (keyword, storage, number, property) are toned down to about 10.5:1 on the editor;
+// functions are a bright spring green #8DFF9E (about 14.5:1), by request, since a toned-down yellow turned olive.
+// Full neon on a dark surface reaches 15:1, which glares and blurs over a long session. Errors are red, warnings amber.
 // accent = the neon emerald glow #1AFFA3: cursor, focus ring, active tab/activity border, badges, buttons, links.
 // The status bar is inverted: the palest pill #D6F7E8 with near-black green text.
 // keywordFill = filled background behind dark text (debug status bar). onAccent = text on accent/filled controls.
@@ -31,7 +32,7 @@ const shared = {
 	shadow: '#00000080',
 };
 const ansi = (p, extra) => ({
-	black: '#3a3a3a', red: '#ff8080', green: p.keyword, yellow: p.func, blue: '#5ca8ff', magenta: '#ff7aab', cyan: p.storage, white: p.fg,
+	black: '#3a3a3a', red: '#ff8080', green: p.keyword, yellow: '#ffd23f', blue: '#5ca8ff', magenta: '#ff7aab', cyan: p.storage, white: p.fg,
 	brightBlack: p.fgDim, brightRed: '#ff9090', brightGreen: '#8affcf', brightYellow: '#fff07a', brightBlue: '#8cc2ff', brightMagenta: '#ff9fc4', brightCyan: '#7af0ff', brightWhite: '#eeeeee',
 	...extra,
 });
@@ -40,19 +41,19 @@ const grayBase = {
 	...shared, name: 'Emerald Hush', file: 'emerald-hush-color-theme.json',
 	bg: '#161616', bgSide: '#121212', bgDeep: '#0e0e0e', bgWidget: '#1f1f1f', bgInput: '#1f1f1f', lineHi: '#1c1c1c',
 	fg: '#c6c6c6', fgMuted: '#a8a8a8', fgDim: '#999999', punct: '#b4b4b4', variable: '#c6c6c6',
-	keyword: '#00e087', storage: '#00d8f2', func: '#e1c400', number: '#7bdb00', constant: '#7bdb00', property: '#00ddb5',
+	keyword: '#00e087', storage: '#00d8f2', func: '#8dff9e', number: '#7bdb00', constant: '#7bdb00', property: '#00ddb5',
 	listSel: '#1f2b26', listHover: '#1c1c1c', listInactive: '#222222',
 };
-const gray = { ...grayBase, highlight: grayBase.func, wordHi: grayBase.storage, ansi: ansi(grayBase) };
+const gray = { ...grayBase, highlight: '#ffd23f', wordHi: grayBase.storage, ansi: ansi(grayBase) };
 
 const forestBase = {
 	...shared, name: 'Emerald Hush Forest', file: 'emerald-hush-forest-color-theme.json',
 	bg: '#121c17', bgSide: '#0e1612', bgDeep: '#0b120e', bgWidget: '#1a2620', bgInput: '#1a2620', lineHi: '#17221c',
 	fg: '#bcd1c7', fgMuted: '#9db8ad', fgDim: '#8fab9f', punct: '#a6d4c0', variable: '#bcd1c7',
-	keyword: '#00e48a', storage: '#00dbf5', func: '#e4c700', number: '#7fdf00', constant: '#7fdf00', property: '#00e1b8',
+	keyword: '#00e48a', storage: '#00dbf5', func: '#8dff9e', number: '#7fdf00', constant: '#7fdf00', property: '#00e1b8',
 	listSel: '#1c2e25', listHover: '#17221c', listInactive: '#1b2721',
 };
-const forest = { ...forestBase, highlight: forestBase.func, wordHi: forestBase.storage, ansi: ansi(forestBase, { black: '#174d38', brightWhite: '#eaf5f0' }) };
+const forest = { ...forestBase, highlight: '#ffd23f', wordHi: forestBase.storage, ansi: ansi(forestBase, { black: '#174d38', brightWhite: '#eaf5f0' }) };
 
 const CODE_MIN = 5.5; // between AA and AAA, by request: every code color on every code surface
 const SOFT_MIN = 4.5; // WCAG AA: comments, UI text, terminal colors
